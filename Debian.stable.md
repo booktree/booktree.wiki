@@ -1,1 +1,0 @@
-Please see the [installation doc](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md) for up-to-date installation information.

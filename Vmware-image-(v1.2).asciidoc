@@ -1,1 +1,0 @@
-Please see https://github.com/gitlabhq/gitlab-vagrant-vm[GitLab VM]
