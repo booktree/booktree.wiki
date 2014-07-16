@@ -4,7 +4,7 @@ Contributors and what he has done during the sprint:
     - implemented X
     - fixed Y
 
-- You https://github.com/you Skype: you
+- Your Name https://github.com/you Skype: you
     - implemented X
     - fixed Y
    
