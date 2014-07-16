@@ -1,10 +1,10 @@
 Contributors and what he has done during the sprint:
 
-- Ciro Santilli https://github.com/cirosantilli
+- Ciro Santilli https://github.com/cirosantilli Skype: ciro.santilli
     - implemented X
     - fixed Y
 
-- You https://github.com/you
+- You https://github.com/you Skype: you
     - implemented X
     - fixed Y
    
