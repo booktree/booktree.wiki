@@ -36,6 +36,7 @@ Options:
 
 - [wkhtmltopdf](https://github.com/wkhtmltopdf/wkhtmltopdf): WebKit based.
     Not much simpler to install than LaTeX, but does not require Md engines with LaTeX output.
+    Used by StackEdit.
 
 - PhantomJS: can convert HTML + CSS to PDF, but only considers pixels, e.g.,
     links show as styled text.
