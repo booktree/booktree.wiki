@@ -31,9 +31,6 @@ Options:
 
 - [Magic Book Project](https://github.com/runemadsen/Magic-Book-Project): AsciiDoc input.
 
-- [jsPDF](https://github.com/MrRio/jsPDF): PDF generation API, no LaTeX. No markdown, only Js API.
-    Might be possible to use from a Markdown renderer.
-
 - [wkhtmltopdf](https://github.com/wkhtmltopdf/wkhtmltopdf): WebKit based.
     Not much simpler to install than LaTeX, but does not require Md engines with LaTeX output.
     Used by StackEdit.
@@ -43,3 +40,8 @@ Options:
 
 - [https://github.com/manuels/texlive.js](https://github.com/manuels/texlive.js)
     TeX Live ported to browser Javascript port through Emscripten.
+
+- [jsPDF](https://github.com/MrRio/jsPDF): PDF generation API, no LaTeX. No markdown, only Js API.
+    Might be possible to use from a Markdown renderer, but this is likely hard.
+
+- [PDFKit](https://github.com/devongovett/pdfkit): Seems similar to jsPDF.
