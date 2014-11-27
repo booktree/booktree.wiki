@@ -15,3 +15,7 @@ Comparison of relevant text web editor interfaces.
 | Template line                                        | ?                                                | ?                                                       | ?                                               | ?                                                                                                              |
 
 - (1) AKA make the first commit.
+
+## Other editors
+
+- <https://github.com/ckeditor/ckeditor-dev> WYSIWYG
