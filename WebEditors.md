@@ -18,4 +18,5 @@ Comparison of relevant text web editor interfaces.
 
 ## Other editors
 
-- <https://github.com/ckeditor/ckeditor-dev> WYSIWYG
+- Prose: used by Penflip
+- <https://github.com/ckeditor/ckeditor-dev> WYSIWYG. Used by O'Reilly Atlas.
