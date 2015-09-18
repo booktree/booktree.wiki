@@ -45,7 +45,7 @@ Make sure that you note who wrote the project, and from which university they ar
 
 -   algebraic stacks project, Columbia university, 45k loc, 15 contributors: <https://github.com/stacks/stacks-project> 
 
--   homotopy type theory, 900 stars, 30k loc <https://github.com/HoTT/book>
+-   homotopy type theory, 900 stars, 30k loc <https://github.com/HoTT/book>, <http://homotopytypetheory.org/book/>
 
 -   There are less than 1M mathematicians for sure <http://mathoverflow.net/questions/5485/how-many-mathematicians-are-there>
 
